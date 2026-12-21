@@ -1,0 +1,26 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.pkl.tmp
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Virtual environments
+venv/
+.venv/
+
+# Model checkpoints
+*.ckpt
+*.h5
+*.keras
+
+# Temporary files
+.DS_Store
+*.log
