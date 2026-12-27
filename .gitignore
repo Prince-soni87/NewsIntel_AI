@@ -1,8 +1,6 @@
-
 # Python
 __pycache__/
 *.py[cod]
-*.pkl.tmp
 
 # Jupyter
 .ipynb_checkpoints/
@@ -16,7 +14,11 @@ __pycache__/
 venv/
 .venv/
 
-# Model checkpoints
+# Model artifacts
+models/
+*.pkl
+*.safetensors
+*.bin
 *.ckpt
 *.h5
 *.keras
